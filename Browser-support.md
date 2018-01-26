@@ -9,7 +9,7 @@ Grey zone: The user is able to use the full functionality of the dApp. Rendering
 
 Browser support list:
 
-First class support: Google Chrome (last two versions)
-Support: Firefox, Safari (last two versions)
-Grey zone: MS Edge
-Explicitly not supported: MS IE in any version (!)
+- First class support: Google Chrome (last two versions)
+- Support: Firefox, Safari (last two versions)
+- Grey zone: MS Edge
+- Explicitly not supported: MS IE in any version (!)
