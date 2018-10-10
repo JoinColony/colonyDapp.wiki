@@ -1,4 +1,4 @@
-Note: This style guide was [originally written](https://github.com/JoinColony/colonyBeta/wiki/Git-Style-Guide) by [Thiago](https://github.com/thiagodelgado111) for the colonyBeta repository.
+_**Note: This style guide was [originally written](https://github.com/JoinColony/colonyBeta/wiki/Git-Style-Guide) by [Thiago](https://github.com/thiagodelgado111) for the colonyBeta repository.**_
 
 A simple style guide to helps us use the same standards, 
 Please feel free to contribute and add more tips to it 😎 💅 💪 
