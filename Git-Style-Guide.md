@@ -10,7 +10,7 @@ Please feel free to contribute and add more tips to it 😎 💅 💪
 - Use one of these keywords to describe what you're doing on that branch:
   [feature, bug, maintenance or experiment]
 - Use this naming pattern, no spaces, separating words using hyphens:
-  `<feature | fix | maintenance | experiment> / <issue no.>-branch-name-with-hyphens`
+  `<feature | fix | maintenance | experiment | ui> / <issue no.>-branch-name-with-hyphens`
 - If you're working with a colleague on the same branch, **never**, **ever**, push with force without a `git pull --rebase` first
 - Consider merging commits that could be merged into a single one without mangling different things together. e.g: styling and performance fix
 - Keep your branches small. Reviewing a branch when you keep forgetting what was the first commit you looked at doesn't help
