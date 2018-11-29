@@ -17,7 +17,7 @@ metacity &
 ```
 
 
-In Chicken[Chicken download | SourceForge.net](https://sourceforge.net/projects/chicken/) (or your favourite VNC client): 
+In [Chicken](https://sourceforge.net/projects/chicken/) (or your favourite VNC client): 
 
 Connect to `localhost:5902`
 
