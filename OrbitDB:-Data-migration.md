@@ -74,3 +74,6 @@ This way we can separate migrations into 2 different types:
 - Projection migrations: discard and rebuilt the projection replaying events
 
 Worth mentioning as well that there are ppl who advocates for immutability. So we **never modify** the event log but always **add events** to it that will reflect the change that needs to be done.
+
+
+(Taken from https://github.com/JoinColony/orbit-poc/issues/36)
