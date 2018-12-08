@@ -250,3 +250,6 @@ said: "Nice to have".
 Smaller stores with fewer writes is the goal for now and we should only load 
 them all when necessary. So the "in-memory" index shouldn't be an impediment
 for now.
+
+
+(Taken from https://github.com/JoinColony/orbit-poc/issues/38)
