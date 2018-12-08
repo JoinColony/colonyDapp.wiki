@@ -222,3 +222,31 @@ Each store type has its own indexing "strategy"
 - https://github.com/orbitdb/orbit-db-kvstore/blob/master/src/KeyValueIndex.js
 
 They all use memory to keep the indexed data though
+
+## How much data do we want to keep in the browser? 
+
+> "Everything. Indexes, store data, snapshots, keys!"
+
+No, orbit's oplog is efficient but it's still susceptible to grow significantly.
+We'll always have the HEAD and "next" entries. So we need to be careful with what 
+we keep in the browser
+
+> "So maybe some snapshots? Snapshots are good!"
+
+Yeah, snapshots are actually nice to have in the browser since we can use them 
+for "backups" before we do migrations or even to prevent users from losing data.
+
+i.e: we can take a snapshot so we make sure we can revert the  store to the 
+given state later.
+
+> "How about indexes? good ol' cache?"
+
+Sure, that's a good idea. So far, orbit keeps indexed data in-memory, which 
+if we think about it looks like a cache layer so we don't need to fetch the data
+again from IPFS. We could improve it a little bit though. Maybe use indexedDB to
+hold indexes like WebDB does? Add a TTL to them? Nevertheless, please notice I 
+said: "Nice to have".
+
+Smaller stores with fewer writes is the goal for now and we should only load 
+them all when necessary. So the "in-memory" index shouldn't be an impediment
+for now.
