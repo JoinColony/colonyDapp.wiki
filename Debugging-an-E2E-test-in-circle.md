@@ -1,6 +1,11 @@
 Connect to the circle instance via ssh (re-run the tests with ssh first). Open the dropdown on the top-right saying "rerun workflow" and click on "rerun job with SSH".
 
-Then:
+Then, as the tests run, click the tab below `Spin up environment`, which says `Run with SSH`. There you'll see something like:
+```
+You can now SSH into this box if your SSH public key is added:
+    $ ssh -p 64535 18.208.151.168
+```
+Use those values to ssh into the machine:
 
 ```
 ssh -p PORT ubuntu@IP_ADDRESS -L 5902:localhost:5901
