@@ -13,8 +13,9 @@ ssh -p PORT ubuntu@IP_ADDRESS -L 5902:localhost:5901
 
 Wait until tests are finished and machine is waiting, then do the following on the circle machine:
 
-```
+```bash
 vncserver -geometry 1280x1024 -depth 24
+# pick any password with > 6 chars, but you're going to need it later. No need for a read-only password
 export DISPLAY=:1.0
 metacity &
 ```
@@ -22,7 +23,7 @@ metacity &
 
 In [Chicken](https://sourceforge.net/projects/chicken/) (or your favourite VNC client): 
 
-Connect to `localhost:5902`
+Connect to `localhost:5902` and type in your password from before
 
 On the ssh terminal
 
