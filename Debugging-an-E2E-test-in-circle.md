@@ -5,7 +5,7 @@ Then, as the tests run, click the tab below `Spin up environment`, which says `R
 You can now SSH into this box if your SSH public key is added:
     $ ssh -p 64535 18.208.151.168
 ```
-Use those values to ssh into the machine:
+Use those values to ssh into the machine (here's the [official guide](https://circleci.com/docs/2.0/browser-testing/#interacting-with-the-browser-over-vnc)):
 
 ```
 ssh -p PORT ubuntu@IP_ADDRESS -L 5902:localhost:5901
@@ -16,7 +16,7 @@ Wait until tests are finished and machine is waiting, then do the following on t
 ```
 sudo apt install vnc4server metacity
 
-vnc4server -geometry 1280x1024 -depth 24
+vncserver -geometry 1280x1024 -depth 24
 export DISPLAY=:1.0
 metacity &
 ```
