@@ -14,8 +14,6 @@ ssh -p PORT ubuntu@IP_ADDRESS -L 5902:localhost:5901
 Wait until tests are finished and machine is waiting, then do the following on the circle machine:
 
 ```
-sudo apt install vnc4server metacity
-
 vncserver -geometry 1280x1024 -depth 24
 export DISPLAY=:1.0
 metacity &
