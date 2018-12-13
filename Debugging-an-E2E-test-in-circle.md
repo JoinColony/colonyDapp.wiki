@@ -49,9 +49,10 @@ export DOCKER_HOST=tcp://35.229.19.161:2376
 Warning! Your values are probably different from these! Take your time, you’ve got two hours.
 
 * Start the stack:
-```
+
+```bash
 cd colonyDapp
-./scripts/start_all.js &
+./scripts/start_all.js & # Do NOT forget the ampersand!
 ```
 (The ampersand is used to run in the background, wait for the message “Stack started”)
 
