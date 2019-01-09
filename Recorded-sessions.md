@@ -14,4 +14,10 @@ It's definitely a good idea to go with .mp4, since it has the best relation betw
 
 # Having issue with audio?
 In OBS you can manage the different sources of audio manually. (Settings > Audio) On Mac when setting the Auxiliary Audio Device to Default the sounds from your devices Mic get recorded well. Well add more solutions here, once we find issues.
- 
+
+# Where to store recordings?
+There's a folder in our shared folder on gdrive.
+
+Please add files with a keyword in the title and the date of recording. 
+Under **Colony Shared > Dev > Recordings**
+https://drive.google.com/open?id=1dmTIatLoO03Gb5tZ_o7VCNo1Vkbk_s0Q
