@@ -11,3 +11,7 @@ https://photography.tutsplus.com/tutorials/obs-for-screen-recording-quick-start-
 It's definitely a good idea to go with .mp4, since it has the best relation between quality and file size.
 
 **Hint:** There's a hotkeys section in the Settings where it's super easy to set a key for starting and stopping the recording, that can be very handy to avoid having to edit the video.  
+
+# Having issue with audio?
+In OBS you can manage the different sources of audio manually. (Settings > Audio) On Mac when setting the Auxiliary Audio Device to Default the sounds from your devices Mic get recorded well. Well add more solutions here, once we find issues.
+ 
