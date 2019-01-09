@@ -1,5 +1,5 @@
 # How to get OBS?
-If you don't have another recommended way to record we recommend OBS studio, it can be downloaded here:
+If you don't have another favourite way to record we recommend OBS studio, it can be downloaded here:
 https://obsproject.com/ ( Mac, Windows and Linux )
 
 # How to setup and use OBS?
