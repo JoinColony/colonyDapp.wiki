@@ -1,0 +1,13 @@
+# How to get OBS?
+If you don't have another recommended way to record we recommend OBS studio, it can be downloaded here:
+https://obsproject.com/ ( Mac, Windows and Linux )
+
+# How to setup and use OBS?
+On installation the current OBS version offers you to look for the best setting for you device which works pretty well. 
+  
+There's a simple guide about how to setup and use OBS for screen recordings here:
+https://photography.tutsplus.com/tutorials/obs-for-screen-recording-quick-start--cms-28549
+
+It's definitely a good idea to go with .mp4, since it has the best relation between quality and file size.
+
+Hint: There's a hotkeys section in the Settings where it's super easy to set a key for starting and stopping the recording, that can be very handy to avoid having to edit the video.  
