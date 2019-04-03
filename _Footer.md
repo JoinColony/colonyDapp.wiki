@@ -1,1 +1,1 @@
-![](https://files.slack.com/files-pri/T02R9QL9S-FEY0F13D0/b_img_0469.png)
+![](https://slack-files.com/T02R9QL9S-FHN1D2AQN-0d79721106)
