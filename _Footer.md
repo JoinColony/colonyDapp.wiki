@@ -1,1 +1,1 @@
-![chris](https://slack-files.com/T02R9QL9S-FHN1D2AQN-0d79721106)
+![](https://i.imgur.com/zEwDFjt.png)
