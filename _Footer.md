@@ -1,1 +1,8 @@
-![](https://i.imgur.com/zEwDFjt.png)
+```
+____________________
+|  Welcome to the  |
+| colonyDapp wiki! |
+|__________________|
+               \
+```
+_______________![](https://i.imgur.com/zEwDFjt.png)
