@@ -1,7 +1,0 @@
-**P1: Critical, Must Now** – Critical issue. System is down or is corrupting data. This has to be fixed immediately within 24 hours. The product or a main feature is unusable in the current state. Don’t do anything else. May have to sleep less tonight. There is business loss already. The longer it’s not fixed, the longer the product and the team are in Failure state.
-
-**P2: High, Must Have** – Major issue for which there is no work around and a certain process cannot continue, but other areas of the system are still functioning. Affecting a significant number users but they are still able to use the main features of the product.
-
-**P3: Medium, Important to Have** – Bug or a minor nuisance but there is a reasonable workaround and will be addressed soon. Affecting a small number of users and is not critical. The main features of the app are still usable. A minor nuisance. If not fixed, will lose nontrivial portion of customers or business according to track record, customer feedback or quantitative analysis.
-
-**P4: Low, Nice to Have** – Minor bug (typo, harmless, or otherwise) that will be fixed when time is available. No quantitative data showing that there will be significant customer/business loss if not fixed, or gain otherwise. Done only in special occasions such as during a team morale, a marketing campaign or customer engagement.
